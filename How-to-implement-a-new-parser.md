@@ -84,7 +84,7 @@ Example:
 The property `tree_identifier_list` creates a list which is used to build up a tree view of the input data.
 The tree can be found on the left side of the Plot Area (see screenshot).
 This tree allows to group the input files according to identifiers which are the keys of the tree.
-In the example the identifiers are the name of the parser, the name of a video sequence and the name of the data.
+The identifiers in the example consist of the name of the parser, the name of a video sequence and the name of the data.
 
 Example:
 ```Python
