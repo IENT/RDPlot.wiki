@@ -64,11 +64,10 @@ In the following some information regarding the implementation of the abstract m
 The abstract property `can_parse_file` checks if your class can parse a certain file.
 As an input the property gets the class `cls` and the `path` to the file. 
 Is the class capable of parsing the file, you have to make sure that the property returns `True`, otherwise it should return `False`. 
-For example you can use the help function `_is_file_text_matching_re_pattern(cls, path, pattern)`.
-This function could check if the file extension matches a certain pattern. 
+The helper function `_is_file_text_matching_re_pattern(cls, path, pattern)` can be useful here in order to check if a file name or file extension matches a certain pattern. 
 Further you should inspect if the content of the file matches your desired pattern.
 Note, that the first class which returns `True` with respect to a file on this method, will be used to parse the file. 
-Thus, classes should implement this method as specific as possible.
+Thus, you should implement this method as specific as possible.
 
 Example:
 ```Python
