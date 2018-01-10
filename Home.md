@@ -10,7 +10,7 @@ Currently, data from the following video coding reference software packages is s
   - H.265 reference software extension SHM for Encoder logs
 
 If you require data from a different source you can extend the parsing capabilities of RD Plot by writing your own parser.
-For more information take a look at this at the wiki page [How to implement a new parser](https://github.com/IENT/RDPlot/wiki/How-to-implement-a-new-parser)
+For more information take a look at the wiki page [How to implement a new parser](https://github.com/IENT/RDPlot/wiki/How-to-implement-a-new-parser)
 .
 
 RD Plot includes the following functionalities:
