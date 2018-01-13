@@ -21,4 +21,4 @@ RD Plot includes the following functionalities:
   - Calculate and display table of bjontegaard delta measurement
   - Export tables as latex style table code
 
-At the wiki page [Functionalities](https://github.com/IENT/RDPlot/wiki/Functionalities) an instruction of the user interface and its functionalities is given.
+You can find an instruction of the user interface and its functionalities at the wiki page [Functionalities](https://github.com/IENT/RDPlot/wiki/Functionalities).
