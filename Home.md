@@ -2,13 +2,16 @@ Welcome to the RDPlot wiki!
 
 [[https://github.com/IENT/RDPlot/blob/master/src/rdplot/logo/PLOT256.png]]
 
-RD Plot is a plotting tool for visualizing rate-distortion data parsed from
-encoder log files of common video coding reference software packages.
+RD Plot is a plotting tool for visualizing rate-distortion data parsed from the output of encoders belonging to common video coding reference software packages. 
+These outputs can be written to files referred to as EncoderLogs in the following.
 Currently, data from the following video coding reference software packages is supported:
-  - H.265 reference software HM for Encoder logs and Decoder analyzer logs
-  - H.265 reference software extension HM360 for Encoder logs
-  - H.265 reference software extension SHM for Encoder logs
+  - H.265 reference software HM for EncoderLogs and DecoderAnalyzerLogs
+  - H.265 reference software extension HM360 for EncoderLogs
+  - H.265 reference software extension SHM for EncoderLogs
+  - H.266 reference software VTM EncoderLogs
 
+Moreover, you can parse simulation data items from xml-formatted files. 
+If you happen to have, a csv-formatted file, which contains your data, RDPlot can parse it for you, as well.
 If you require data from a different source you can extend the parsing capabilities of RD Plot by writing your own parser.
 For more information take a look at the wiki page [How to implement a new parser](https://github.com/IENT/RDPlot/wiki/How-to-implement-a-new-parser)
 .
