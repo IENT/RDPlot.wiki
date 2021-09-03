@@ -14,4 +14,4 @@ If you have simulation data items saved as dictionaries in Python which you want
 ## Confidence Intervals
 In RDPlot you can display data points containing a confidence interval using the csv-file format:
 
-- [How to parse CSV files with confidence intervals](https://github.com/IENT/RDPlot/wiki/How-to-parse-csv-files)
+- [How to parse CSV files with confidence intervals](https://github.com/IENT/RDPlot/wiki/How-to-parse-csv-ci-files)
