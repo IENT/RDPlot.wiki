@@ -1,6 +1,6 @@
 Welcome to the RDPlot wiki!
 
-[[https://github.com/IENT/RDPlot/blob/master/src/rdplot/logo/PLOT256.png]]
+![CSV_CI_Example](resources/figures/rdplot_gui.png)
 
 RD Plot is a plotting tool for visualizing rate-distortion data parsed from the output of encoders belonging to common video coding reference software packages. 
 These outputs can be written to files referred to as EncoderLogs in the following.
