@@ -1,4 +1,4 @@
-Welcome to the RDPlot wiki!
+## Welcome to the RDPlot wiki!
 
 ![CSV_CI_Example](resources/figures/rdplot_gui.png)
 
