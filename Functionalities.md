@@ -9,7 +9,7 @@ These guides show how RDPlot will parse your simulation data items, if you have 
 ## Generating Simulation Data Items using Python
 If you have simulation data items saved as dictionaries in Python which you want to export as `xml` files, you can follow this guide:
 
-- [How to generate XML files containing simulation data items using Python](https://github.com/IENT/RDPlot/wiki/How-to-parse-xml-files)
+- [How to generate XML files containing simulation data items using Python](https://github.com/IENT/RDPlot/wiki/Generating-XML-Datlog-files-using-Python)
 
 ## Confidence Intervals
 In RDPlot you can display data points containing a confidence interval using the csv-file format:
