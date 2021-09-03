@@ -1,7 +1,7 @@
 # Extract Simulation Data
 
 ## Already Implemented Simulation Data Types
-RDPlot is currently capable of parsing data from the reference software for HEVC(HM-16.3), the HEVC extensions for 360 video and the HEVC scalability extension. 
+RDPlot is currently capable of parsing data from the reference software for HEVC(HM), the HEVC extensions for 360 video, the HEVC scalability extension (SHM), and VVC (VTM). 
 If you want to parse data from a different source, you need to write a new parser.
 As input files RDPlot currently accepts `*.rd, *.log and *.xml` files.
 
